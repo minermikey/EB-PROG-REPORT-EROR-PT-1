@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\michael singh\\desktop\\gitup\\prog3b-eb-poe-pt-1\\winformsapp1\\winformsapp1\\informaitonview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\informaitonview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\winformsapp1\\informaitonview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\informaitonview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\michael singh\\desktop\\gitup\\prog3b-eb-poe-pt-1\\winformsapp1\\winformsapp1\\informaitonview.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\informaitonview.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\michael singh\\desktop\\gitup\\prog3b-eb-poe-pt-1\\winformsapp1\\winformsapp1\\reportissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\reportissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\winformsapp1\\loginandreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\loginandreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\winformsapp1\\reportissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\reportissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\winformsapp1\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\michael singh\\desktop\\gitup\\prog3b-eb-poe-pt-1\\winformsapp1\\winformsapp1\\reportissue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\reportissue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\michael singh\\desktop\\gitup\\prog3b-eb-poe-pt-1\\winformsapp1\\winformsapp1\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E408C325-9455-4D4F-87EF-F48775242709}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginandReg.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\LoginandReg.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\LoginandReg.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\LoginandReg.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\LoginandReg.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:29:25.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InformaitonView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\InformaitonView.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\InformaitonView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:28:03.44Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportIssue.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ReportIssue.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\ReportIssue.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:03:25.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InformaitonView.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\InformaitonView.Designer.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\InformaitonView.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:25:03.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InformaitonView.cs",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\InformaitonView.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\InformaitonView.cs",
+              "RelativeToolTip": "WinFormsApp1\\InformaitonView.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:58:23.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportIssue.cs",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ReportIssue.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.cs",
+              "RelativeToolTip": "WinFormsApp1\\ReportIssue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:32:28.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\MainMenu.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\MainMenu.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\MainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:41:48.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportIssue.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ReportIssue.Designer.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\ReportIssue.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\ReportIssue.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:41:11.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\MainMenu.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\Michael Singh\\Desktop\\GitUp\\PROG3B-EB-POE-Pt-1\\WinFormsApp1\\WinFormsApp1\\MainMenu.cs",
+              "RelativeToolTip": "WinFormsApp1\\MainMenu.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:41:53.927Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
